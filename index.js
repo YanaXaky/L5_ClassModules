@@ -1,0 +1,13 @@
+import FinalGrade from "./FinalGrade.js";
+let a = new FinalGrade("Математика", 8, true, "Экзамен");
+let b = new FinalGrade("Программирование", 5, true, "Зачёт");
+a.show();
+b.show();
+let c = a.copy();
+let d = FinalGrade.clone(a);
+console.log(c === a);
+console.log(d === a);
+a.mark = 3;
+a.show();
+b.delete();
+b.show();
